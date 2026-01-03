@@ -1,0 +1,29 @@
+# File in /etc/evremap.toml
+# Run the following command to apply changes (on Arch) : systemctl restart evremap.service
+device_name = "KINESIS FREESTYLE KB700 KB700 Kinesis Freestyle"
+
+[[dual_role]]
+input = "KEY_CAPSLOCK"
+hold = ["KEY_LEFTCTRL"]
+tap = ["KEY_ESC"]
+
+[[remap]]
+input = ["KEY_LEFTSHIFT", "KEY_F7"]
+output = ["KEY_PLAYPAUSE"]
+
+[[remap]]
+input = ["KEY_LEFTSHIFT", "KEY_F8"]
+output = ["KEY_MUTE"]
+
+[[remap]]
+input = ["KEY_LEFTSHIFT", "KEY_F9"]
+output = ["KEY_VOLUMEDOWN"]
+
+[[remap]]
+input = ["KEY_LEFTSHIFT", "KEY_F10"]
+output = ["KEY_VOLUMEUP"]
+
+[[dual_role]]
+input = "KEY_RIGHTSHIFT"
+hold = ["KEY_LEFTMETA"]
+tap = ["KEY_BACKSPACE"]
